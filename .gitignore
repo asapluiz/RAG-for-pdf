@@ -13,9 +13,6 @@ __pycache__/
 *.pyd
 .Python
 
-# Uploads & generated data
-uploads/
-vector_db/
 
 # Distribution / packaging
 dist/
